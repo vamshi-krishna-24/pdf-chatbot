@@ -1,0 +1,21 @@
+# Generated artifacts (regenerate via generate_samples.py / cli build)
+index.pkl
+sample_docs/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# Secrets — never commit
+.env
+.env.*
+*.key
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
